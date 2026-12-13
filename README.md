@@ -57,14 +57,6 @@ sha256sum --check --ignore-missing checksums.txt
 gh attestation verify containers-common_0.68.1_all.deb --repo podman-container-tools-community/containers-common
 ```
 
-Releases up to v0.70.0 were built before this repository moved here from the
-`containers-community` organization: verify those with `containers-community` in place of
-`podman-container-tools-community` in the identity and in `--repo`. Their packages are
-signed with the containers-community key (fingerprint
-`B9D5 3525 D52C 03C8 56ED 38D3 54CB 7EDE 7DE7 72B1`), later ones with the key of the
-[distribution](https://github.com/podman-container-tools-community/distribution)
-repository.
-
 ## Which versions are released
 
 Every upstream containers-common release (`common/vX.Y.Z` tags of container-libs) from
